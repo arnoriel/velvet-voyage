@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Tambahkan ini supaya background defaultnya gelap sesuai tema premium */
+body {
+  @apply bg-brand-dark;
+  margin: 0;
+  padding: 0;
+}

@@ -1,0 +1,179 @@
+{
+  "destinations": [
+    {
+      "id": 1,
+      "name": "Amalfi Coast, Italy",
+      "category": "Beach & Culture",
+      "image": "https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=1200&q=80",
+      "description": "Permata pesisir Italia dengan pemandangan tebing yang ikonik, jalanan sempit yang menawan, dan layanan hotel bintang lima di tebing Positano.",
+      "packages": [{
+        "id": "it-01", "title": "Mediterranean Dream", "price": "4,500", "duration": "5 Days 4 Nights",
+        "itinerary": [
+          {"day": 1, "activity": "Arrive at Naples, Private Mercedes transfer to Positano. Sunset dinner at La Sponda."},
+          {"day": 2, "activity": "Private Riva Boat Tour to Capri & Blue Grotto with champagne on board."},
+          {"day": 3, "activity": "Guided tour of Amalfi & Ravello. Private wine tasting at a historic vineyard."},
+          {"day": 4, "activity": "Cooking class with a Michelin-star chef in a lemon grove."},
+          {"day": 5, "activity": "Leisure morning and private transfer to Naples Airport."}
+        ]
+      }]
+    },
+    {
+      "id": 2,
+      "name": "Kyoto, Japan",
+      "category": "Zen & Luxury",
+      "image": "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1200&q=80",
+      "description": "Ketenangan spiritual di kuil kuno dengan sentuhan modern ryokan bintang lima dan tradisi kuliner Kaiseki yang otentik.",
+      "packages": [{
+        "id": "jp-01", "title": "Zen Heritage", "price": "3,800", "duration": "4 Days 3 Nights",
+        "itinerary": [
+          {"day": 1, "activity": "Private arrival transfer by Lexus. Check-in at Hoshinoya Kyoto via private boat."},
+          {"day": 2, "activity": "Private Tea Ceremony with a Grand Master. Evening Geisha experience in Gion."},
+          {"day": 3, "activity": "Arashiyama Bamboo Grove early access and Zen meditation with a monk."},
+          {"day": 4, "activity": "Bespoke shopping tour and transfer to Kansai Airport via Shinkansen Green Car."}
+        ]
+      }]
+    },
+    {
+      "id": 3,
+      "name": "Bora Bora, French Polynesia",
+      "category": "Tropical Paradise",
+      "image": "https://cdn.britannica.com/16/60016-050-5D8447C8/peaks-Bora-Bora-Society-Islands-lagoon-French-Polynesia.jpg",
+      "description": "Definisi surga dunia dengan bungalow di atas air, laguna biru kristal, dan pemandangan Gunung Otemanu.",
+      "packages": [{
+        "id": "bb-01", "title": "Overwater Bliss", "price": "8,200", "duration": "6 Days 5 Nights",
+        "itinerary": [
+          {"day": 1, "activity": "Yacht transfer from airport. Welcome sunset cocktails at your overwater villa."},
+          {"day": 2, "activity": "Private shark and ray snorkeling safari with traditional motu lunch."},
+          {"day": 3, "activity": "Helicopter tour over the heart-shaped Tupai island."},
+          {"day": 4, "activity": "Polynesian Spa ritual and romantic dinner on a private beach."},
+          {"day": 5, "activity": "Jet ski tour around the main island and Mount Otemanu."},
+          {"day": 6, "activity": "Farewell breakfast delivered by canoe to your villa."}
+        ]
+      }]
+    },
+    {
+      "id": 4,
+      "name": "St. Moritz, Switzerland",
+      "category": "Ski & Winter",
+      "image": "https://assets.vogue.com/photos/58b09cbe9ce5f81d31b4e9ea/16:9/w_1280,c_limit/00-social-winter-guide-to-st-moritz-switzerland.jpg",
+      "description": "Tempat peristirahatan musim dingin paling mewah di dunia, favorit bagi keluarga kerajaan dan selebritas.",
+      "packages": [{
+        "id": "sw-01", "title": "Alpine Luxury", "price": "6,700", "duration": "7 Days 6 Nights",
+        "itinerary": [
+          {"day": 1, "activity": "Arrive via Glacier Express Excellence Class. Check-in at Badrutt's Palace."},
+          {"day": 2, "activity": "Private ski instructor and VIP access to Corviglia slopes."},
+          {"day": 3, "activity": "Horse-drawn carriage ride through Val Fex and outdoor fondue."},
+          {"day": 4, "activity": "Shopping tour on Via Serlas and evening at the Casino."},
+          {"day": 5, "activity": "Ice skating on the lake and luxury spa afternoon."},
+          {"day": 6, "activity": "Private flight excursion over the Bernina Massif."},
+          {"day": 7, "activity": "Departure via private limousine transfer."}
+        ]
+      }]
+    },
+    {
+      "id": 5,
+      "name": "Cappadocia, Turkey",
+      "category": "Historical Adventure",
+      "image": "https://static.independent.co.uk/2025/07/30/13/15/iStock-1339814820.jpeg",
+      "description": "Negeri dongeng dengan formasi batuan unik, kota bawah tanah, dan pemandangan balon udara yang spektakuler.",
+      "packages": [{
+        "id": "tr-01", "title": "Anatolian Spirit", "price": "3,200", "duration": "4 Days 3 Nights",
+        "itinerary": [
+          {"day": 1, "activity": "Check-in at Museum Hotel (Relais & Châteaux). Private cave wine cellar tasting."},
+          {"day": 2, "activity": "Sunrise Private Hot Air Balloon flight. Guided tour of Goreme Open Air Museum."},
+          {"day": 3, "activity": "Horseback riding through Love Valley at sunset. Traditional Whirling Dervish show."},
+          {"day": 4, "activity": "Breakfast overlooking the valleys and transfer to Nevsehir Airport."}
+        ]
+      }]
+    }
+  ],
+  "flights": [
+    { 
+      "id": 1, 
+      "airline": "Emirates", 
+      "class": "First Class", 
+      "from": "JKT", 
+      "to": "DXB", 
+      "price": "12,400", 
+      "time": "08:30 PM", 
+      "duration": "8h 15m", 
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Emirates_logo.svg/1024px-Emirates_logo.svg.png" 
+    },
+    { 
+      "id": 2, 
+      "airline": "Qatar Airways", 
+      "class": "Business Class", 
+      "from": "JKT", 
+      "to": "DOH", 
+      "price": "9,800", 
+      "time": "11:00 PM", 
+      "duration": "9h 30m", 
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQKxd59ao-885IFEfrflay3HxHq0uvLHOfuA&s" 
+    },
+    { 
+      "id": 3, 
+      "airline": "Singapore Airlines", 
+      "class": "Suites", 
+      "from": "SIN", 
+      "to": "LHR", 
+      "price": "15,200", 
+      "time": "01:15 AM", 
+      "duration": "13h 45m", 
+      "logo": "https://cdn.worldvectorlogo.com/logos/singapore-airlines.svg" 
+    },
+    { 
+      "id": 4, 
+      "airline": "Etihad Airways", 
+      "class": "The Residence", 
+      "from": "AUH", 
+      "to": "JFK", 
+      "price": "32,000", 
+      "time": "10:00 AM", 
+      "duration": "14h 20m", 
+      "logo": "https://images.seeklogo.com/logo-png/17/1/etihad-airways-logo-png_seeklogo-177330.png" 
+    },
+    { 
+      "id": 5, 
+      "airline": "Lufthansa", 
+      "class": "First Class", 
+      "from": "FRA", 
+      "to": "LAX", 
+      "price": "11,500", 
+      "time": "01:40 PM", 
+      "duration": "11h 50m", 
+      "logo": "https://images.seeklogo.com/logo-png/8/2/lufthansa-logo-png_seeklogo-86162.png" 
+    },
+    { 
+      "id": 6, 
+      "airline": "All Nippon Airways", 
+      "class": "The Suite", 
+      "from": "HND", 
+      "to": "SFO", 
+      "price": "14,100", 
+      "time": "09:20 PM", 
+      "duration": "10h 10m", 
+      "logo": "https://images.seeklogo.com/logo-png/0/1/ana-logo-png_seeklogo-8606.png" 
+    },
+    { 
+      "id": 7, 
+      "airline": "Private Jet", 
+      "class": "Global 7500", 
+      "from": "VNY", 
+      "to": "ASE", 
+      "price": "45,000", 
+      "time": "On Demand", 
+      "duration": "2h 15m", 
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1rAO68ySiXSPKvXQF817k-6ohrBgaWM_KjQ&s" 
+    }
+  ],
+  "gallery": [
+    "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=800&q=80",
+    "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80",
+    "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=800&q=80",
+    "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=800&q=80",
+    "https://images.unsplash.com/photo-1510076857177-7470076d4098?auto=format&fit=crop&w=800&q=80",
+    "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=800&q=80",
+    "https://images.unsplash.com/photo-1445013517791-41bcd7488562?auto=format&fit=crop&w=800&q=80",
+    "https://images.unsplash.com/photo-1578683010236-d716f9a3f28d?auto=format&fit=crop&w=800&q=80"
+  ]
+}
